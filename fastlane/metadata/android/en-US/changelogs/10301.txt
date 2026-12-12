@@ -1,0 +1,2 @@
+- Fixed: the text cursor was hidden behind highlighted text in the editor.
+- Fixed: a note edited on two devices before syncing is merged (or kept as a conflict copy) and sent in the same sync, instead of being reported as "older, not written".
