@@ -1,0 +1,2 @@
+- Format as table keeps the text in its own font: the columns are lined up by widening the gap between them instead of padding with spaces in a fixed-width font. The old behaviour is a preference (Preferences → Behavior → Editor → Tables in a fixed-width font).
+- The editor's context menu offers Copy URL and Open URL when the caret is in a link or a URL.

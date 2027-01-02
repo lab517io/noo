@@ -1,0 +1,4 @@
+- Voice memos: on-device transcription now uses TinyASR: faster, more accurate, with per-language models (32-39 MB) downloaded only when you ask.
+- Fixed: voice memo recording on macOS failed with a missing-symbol error.
+- Editor: the Font menu is grouped by kind, recent fonts first, and a new Pasted font preference sets one font for text pasted or shared from other apps.
+- macOS: Cmd+Shift+F now opens the database search.
